@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "e0abef44-1d86-4e54-bce0-3fd00e6f5b3d",
+  "name": "background",
+  "symbol": "bg_background",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "filename": "background.png",
+  "tileColors": "01168+",
+  "autoColor": false
+}

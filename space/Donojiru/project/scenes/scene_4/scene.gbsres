@@ -1,0 +1,22 @@
+{
+  "_resourceType": "scene",
+  "id": "90c63c4c-f78d-4482-8551-84714d01ee41",
+  "_index": 3,
+  "name": "Scene 4",
+  "backgroundId": "73ff79e2-2a21-441b-b611-700c6b17c74d",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "ADVENTURE",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "0f7+002+0f4+002+0f5+006+0f2+002+0f2+004+0f4+00d+0f!003+0f3+004+0f2+006+0f2+004+0f7+00!0f!003+0f6+00a+0f!00!0f!002+0f2+002+0f2+009+0f4+00!0f2+003+0f2+008+0f4+002+0f!004+0f!00!0f!006+0f3+003+0f!004+0f!00!0f!006+0f2+002+0f3+004+0f!00!0f!006+0f2+00!0f3+005+0f!009+0f4+005+0f2+0010+0f3+009+0f6+00!0f2+00!0f!00!0f2+002+0f5+003+0f5+003+0f!00!0f5+001a+0f3+002+0f4+008+0f2+00!0f9+",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_4",
+  "x": 1119,
+  "y": 38,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

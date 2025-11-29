@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "886a68a6-e54a-448e-90c6-983387163966",
+  "name": "story1-1",
+  "symbol": "bg_story1_1",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "filename": "story1-1.png",
+  "tileColors": "01168+",
+  "autoColor": false
+}
